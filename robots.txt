@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mahatsn-dotcom.github.io/GNMS-Class-12-Practice/sitemap.xml
